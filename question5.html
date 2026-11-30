@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        document.addEventListener('contextmenu', event => event.preventDefault());
+
+    </script>
+    <title>Computer Training Centre</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f5f9;
+        }
+
+        /* HEADER - BLOCK */
+        header {
+            display: block;
+            background-color: #17365d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        /* NAVIGATION - FLEX */
+        nav {
+           
+            background-color: #dbeafe;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* NAVIGATION ITEMS - INLINE-BLOCK */
+        nav a {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+
+        /* INTRODUCTION - BLOCK */
+        .intro {
+            background-color: white;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* INLINE */
+        .highlight {
+            display: inline;
+            background-color: yellow;
+        }
+
+        /* INLINE-BLOCK */
+        .admission {
+            display: inline-block;
+            background-color: #16a34a;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        /* COURSE SECTION - GRID */
+        .courses {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .course {
+            background-color: #dbeafe;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* WHY CHOOSE US - FLEX */
+        .features {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .feature {
+            background-color: #dcfce7;
+            padding: 20px;
+            flex: 1;
+            text-align: center;
+        }
+
+        /* FOOTER - BLOCK */
+        footer {
+            display: block;
+            background-color: #17365d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NIELIT COMPUTER CENTRE</h1>
+        <p>Learn | Practise | Grow</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="intro">
+
+        <h2>Welcome to Our Centre</h2>
+
+        <p>
+            Develop your computer skills with
+            <span class="highlight">
+                practical training
+            </span>
+            and professional guidance.
+        </p>
+
+        <div class="admission">
+            Admissions Open for 2026-27
+        </div>
+
+    </div>
+
+    <h2 style="text-align:center;">Our Courses</h2>
+
+    <div class="courses">
+
+        <div class="course">
+            <h3>DCA</h3>
+            <p>Diploma in Computer Applications</p>
+        </div>
+
+        <div class="course">
+            <h3>CAA</h3>
+            <p>Computer Applications Associate</p>
+        </div>
+
+        <div class="course">
+            <h3>O LEVEL</h3>
+            <p>Foundation Course in IT</p>
+        </div>
+
+        <div class="course">
+            <h3>IT ASSISTANT</h3>
+            <p>Office and IT Skills</p>
+        </div>
+
+    </div>
+
+    <h2 style="text-align:center;">Why Choose Us?</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            Practical Training
+        </div>
+
+        <div class="feature">
+            Experienced Faculty
+        </div>
+
+        <div class="feature">
+            Computer Labs
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 NIELIT COMPUTER CENTRE</p>
+    </footer>
+
+</body>
+</html>
